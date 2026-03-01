@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f4f4f4;
+}
+
+.container{
+width:70%;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+h1{
+text-align:center;
+}
+
+fieldset{
+margin-bottom:15px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid black;
+padding:8px;
+text-align:center;
+}
+
+footer{
+margin-top:20px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Web Development Workshop</h1>
+
+<p>This event helps students learn HTML, CSS and JavaScript.</p>
+
+<h3>Event Information</h3>
+<ul>
+<li>Date: 25-03-2026</li>
+<li>Time: 10:00 AM</li>
+<li>Venue: Computer Lab</li>
+<li>Organizer: CSE Department</li>
+</ul>
+
+<form>
+
+<fieldset>
+<legend>Personal Information</legend>
+
+Name:<br>
+<input type="text"><br><br>
+
+Email:<br>
+<input type="email"><br><br>
+
+Phone:<br>
+<input type="text"><br><br>
+
+DOB:<br>
+<input type="date"><br><br>
+
+Gender:<br>
+<input type="radio" name="g">Male
+<input type="radio" name="g">Female
+</fieldset>
+
+<fieldset>
+<legend>Event Selection</legend>
+
+<select>
+<option>Web Development</option>
+<option>UI/UX</option>
+<option>JavaScript</option>
+</select><br><br>
+
+Mode:<br>
+<input type="radio" name="mode">Online
+<input type="radio" name="mode">Offline
+</fieldset>
+
+<fieldset>
+<legend>Additional Details</legend>
+
+College:<br>
+<input type="text"><br><br>
+
+Upload ID:<br>
+<input type="file"><br><br>
+
+Comments:<br>
+<textarea></textarea>
+</fieldset>
+
+<input type="checkbox"> I confirm the above details<br><br>
+
+<input type="submit">
+<input type="reset">
+
+</form>
+
+<h3>Registered Participants</h3>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Event</th>
+<th>Mode</th>
+</tr>
+
+<tr>
+<td>XYZ</td>
+<td>xyz@gmail.com</td>
+<td>9876543210</td>
+<td>Web Development</td>
+<td>Offline</td>
+</tr>
+
+</table>
+
+<footer>
+<p>Contact: events@abccollege.edu | +91 94444 12345</p>
+</footer>
+
+</div>
+</body>
+</html>
